@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Procés Tecnològic Pas a Pas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="capcalera">
+  <h1>EL PROCÉS TECNOLÒGIC PAS A PAS</h1>
+  <p>Del repte al producte final. Silvia Mejías</p>
+</header>
+
+<nav class="menu">
+  <a href="#inici">Inici</a>
+  <a href="#exemples">Exemples</a>
+  <a href="#activitat1">Activitat 1</a>
+  <a href="#activitat2">Activitat 2</a>
+  <a href="#activitat3">Activitat 3</a>
+  <a href="#recursos">Recursos</a>
+  <a href="#reflexio">Reflexió</a>
+</nav>
+
+<main>
+
+  <!-- ============ INICI ============ -->
+  <section id="inici">
+    <h2>Les 5 fases del procés tecnològic</h2>
+    <p class="intro-seccio">Clica cada fase per veure'n l'explicació.</p>
+
+    <div class="fases-grid">
+      <div class="fase-card" id="card-necessitat" onclick="mostrarInfo('necessitat')">
+        <span class="icona">🔍</span>
+        <span class="nom-fase">1. Detecció de la necessitat</span>
+      </div>
+      <div class="fase-card" id="card-idea" onclick="mostrarInfo('idea')">
+        <span class="icona">💡</span>
+        <span class="nom-fase">2. Idea i recerca</span>
+      </div>
+      <div class="fase-card" id="card-disseny" onclick="mostrarInfo('disseny')">
+        <span class="icona">✏️</span>
+        <span class="nom-fase">3. Disseny i planificació</span>
+      </div>
+      <div class="fase-card" id="card-construccio" onclick="mostrarInfo('construccio')">
+        <span class="icona">🔨</span>
+        <span class="nom-fase">4. Construcció</span>
+      </div>
+      <div class="fase-card" id="card-avaluacio" onclick="mostrarInfo('avaluacio')">
+        <span class="icona">✅</span>
+        <span class="nom-fase">5. Avaluació</span>
+      </div>
+    </div>
+
+    <p id="infoFase"></p>
+  </section>
+
+  <!-- ============ EXEMPLES ============ -->
+  <section id="exemples">
+    <h2>Exemples aplicats</h2>
+    <p class="intro-seccio">Tres projectes reals de classe, explicats fase a fase.</p>
+
+    <div class="exemples-grid">
+
+      <article class="exemple-card">
+        <div class="figura">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <rect x="15" y="10" width="70" height="55" fill="none" stroke="#0B2E4F" stroke-width="3"/>
+            <circle cx="50" cy="37" r="14" fill="none" stroke="#1D6FA5" stroke-width="3"/>
+            <rect x="20" y="70" width="60" height="6" fill="#8ECAE6"/>
+            <rect x="30" y="78" width="40" height="5" fill="#4A7FC1"/>
+          </svg>
+        </div>
+        <div class="contingut">
+          <h3>El parc del barri</h3>
+          <ol>
+            <li><strong>Necessitat:</strong> al barri no hi ha cap lloc a l'aire lliure per quedar; poc pressupost i termini de 6 mesos.</li>
+            <li><strong>Idea:</strong> es miren exemples d'altres pobles i es tria aprofitar part de l'aparcament del mercat.</li>
+            <li><strong>Disseny:</strong> es dissenya un espai circular amb mobiliari de fusta i una pèrgola.</li>
+            <li><strong>Construcció:</strong> es treu l'asfalt, es planta gespa i es col·loca el mobiliari seguint el pla.</li>
+            <li><strong>Avaluació:</strong> els veïns ja tenen un lloc on quedar-se; l'objectiu inicial es compleix.</li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="exemple-card">
+        <div class="figura">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="15" width="60" height="60" fill="none" stroke="#0B2E4F" stroke-width="3"/>
+            <rect x="30" y="25" width="40" height="40" fill="none" stroke="#3D8BC7" stroke-width="2"/>
+            <line x1="20" y1="15" x2="10" y2="8" stroke="#0B2E4F" stroke-width="3"/>
+            <line x1="80" y1="15" x2="90" y2="8" stroke="#0B2E4F" stroke-width="3"/>
+          </svg>
+        </div>
+        <div class="contingut">
+          <h3>El marc de fotos</h3>
+          <ol>
+            <li><strong>Necessitat:</strong> exposar les fotos de l'excursió de curs a l'aula.</li>
+            <li><strong>Idea:</strong> es busquen marcs senzills fets amb pals de gelat o cartró; es tria el de pals de gelat.</li>
+            <li><strong>Disseny:</strong> croquis amb les mides del marc i el color escollit.</li>
+            <li><strong>Construcció:</strong> es tallen i s'enganxen els pals seguint el croquis, respectant la seguretat amb l'x-acto.</li>
+            <li><strong>Avaluació:</strong> es comprova que el marc aguanta dret i que hi cap la fotografia.</li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="exemple-card">
+        <div class="figura">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <rect x="25" y="55" width="50" height="10" rx="3" fill="#0B2E4F"/>
+            <rect x="40" y="20" width="20" height="40" rx="4" fill="none" stroke="#1D6FA5" stroke-width="3" transform="rotate(-18 50 40)"/>
+          </svg>
+        </div>
+        <div class="contingut">
+          <h3>El suport per al mòbil</h3>
+          <ol>
+            <li><strong>Necessitat:</strong> a taula, el mòbil sempre cau o no es veu bé mentre estudiem.</li>
+            <li><strong>Idea:</strong> es comparen dissenys de fusta, cartró i filferro; es tria un disseny de fusta plegable.</li>
+            <li><strong>Disseny:</strong> croquis amb l'angle d'inclinació i les mides exactes.</li>
+            <li><strong>Construcció:</strong> es talla la fusta amb la serra de marqueteria i es llima seguint les normes de seguretat.</li>
+            <li><strong>Avaluació:</strong> es comprova que el mòbil no rellisca i es veu bé; si cal, s'ajusta l'angle.</li>
+          </ol>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ ACTIVITAT 1 ============ -->
+  <section id="activitat1">
+    <h2>Activitat 1 · Associa cada acció amb la seva fase</h2>
+    <p class="intro-seccio">15 situacions. Tria a quina de les 5 fases correspon cadascuna.</p>
+
+    <div class="quiz-box">
+      <div id="at1-quiz">
+        <p class="quiz-progres" id="at1-progres"></p>
+        <p class="quiz-enunciat" id="at1-text"></p>
+        <div class="opcions-grid" id="at1-opcions"></div>
+        <p class="feedback" id="at1-feedback"></p>
+      </div>
+      <div id="at1-final" class="quiz-final"></div>
+    </div>
+  </section>
+
+  <!-- ============ ACTIVITAT 2 ============ -->
+  <section id="activitat2">
+    <h2>Activitat 2 · Test de 30 preguntes</h2>
+    <p class="intro-seccio">4 opcions per pregunta. El resultat apareix a l'instant i es passa sol a la següent.</p>
+
+    <div class="quiz-box">
+      <div id="at2-quiz">
+        <p class="quiz-progres" id="at2-progres"></p>
+        <p class="quiz-enunciat" id="at2-text"></p>
+        <div class="opcions-grid" id="at2-opcions"></div>
+      </div>
+      <div id="at2-final" class="quiz-final"></div>
+    </div>
+  </section>
+
+  <!-- ============ ACTIVITAT 3 ============ -->
+  <section id="activitat3">
+    <h2>Activitat 3 · Vertader o fals</h2>
+    <p class="intro-seccio">30 afirmacions. Si l'afirmació és falsa, en encertar veuràs la versió correcta.</p>
+
+    <div class="quiz-box">
+      <div id="at3-quiz">
+        <p class="quiz-progres" id="at3-progres"></p>
+        <p class="quiz-enunciat" id="at3-text"></p>
+        <div class="vf-botons">
+          <button class="opcio-btn" id="at3-vertader" onclick="respondreActivitat3(true)">✅ Vertader</button>
+          <button class="opcio-btn" id="at3-fals" onclick="respondreActivitat3(false)">❌ Fals</button>
+        </div>
+        <p class="feedback" id="at3-feedback"></p>
+        <button class="btn-seguent oculta" id="at3-seguent" onclick="avancarActivitat3()">Següent afirmació →</button>
+      </div>
+      <div id="at3-final" class="quiz-final"></div>
+    </div>
+  </section>
+
+  <!-- ============ RECURSOS ============ -->
+  <section id="recursos">
+    <h2>Recursos</h2>
+    <p class="intro-seccio">Material de suport per elaborar la memòria tècnica del teu propi projecte.</p>
+
+    <ul class="recursos-llista">
+      <li>
+        <span class="icona-recurs">📄</span>
+        <span><a href="plantilla_memoria_tecnica.docx" download>Plantilla descarregable de memòria tècnica (.docx)</a><br>
+        Document editable amb tots els apartats: portada, índex, cada fase, pressupost, bibliografia i annexos.</span>
+      </li>
+      <li>
+        <span class="icona-recurs">📝</span>
+        <span><a href="exemple_resolt_memoria_tecnica.docx" download>Exemple resolt de memòria tècnica (.docx)</a><br>
+        Una memòria tècnica completa, feta a partir de la plantilla, amb el projecte "Suport per al mòbil de fusta plegable" com a model de referència.</span>
+      </li>
+    </ul>
+
+    <h3 style="margin-top:2rem;">Exemples de croquis i esbossos</h3>
+    <div class="croquis-grid">
+      <figure>
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="20" width="60" height="40" fill="none" stroke="#0B2E4F" stroke-width="2"/>
+          <line x1="20" y1="15" x2="20" y2="20" stroke="#0B2E4F" stroke-width="1"/>
+          <line x1="80" y1="15" x2="80" y2="20" stroke="#0B2E4F" stroke-width="1"/>
+          <line x1="20" y1="15" x2="80" y2="15" stroke="#0B2E4F" stroke-width="1"/>
+          <text x="50" y="12" font-size="7" text-anchor="middle" fill="#0B2E4F">30 cm</text>
+        </svg>
+        <figcaption>Croquis amb mides</figcaption>
+      </figure>
+      <figure>
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="50,15 85,75 15,75" fill="none" stroke="#1D6FA5" stroke-width="2"/>
+          <circle cx="50" cy="55" r="12" fill="none" stroke="#8ECAE6" stroke-width="2"/>
+        </svg>
+        <figcaption>Esbós de vistes</figcaption>
+      </figure>
+      <figure>
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <rect x="15" y="40" width="70" height="15" fill="none" stroke="#4A7FC1" stroke-width="2"/>
+          <rect x="35" y="55" width="10" height="20" fill="none" stroke="#4A7FC1" stroke-width="2"/>
+          <rect x="55" y="55" width="10" height="20" fill="none" stroke="#4A7FC1" stroke-width="2"/>
+        </svg>
+        <figcaption>Plànol senzill</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTE / REFLEXIÓ ============ -->
+  <section id="reflexio">
+    <h2>Reflexió final</h2>
+    <p class="intro-seccio">Abans d'acabar, dedica uns minuts a valorar el teu propi procés d'aprenentatge.</p>
+
+    <form id="reflexio-form" onsubmit="return enviarReflexio(event)">
+      <div>
+        <label for="nom">Nom i cognoms</label>
+        <input type="text" id="nom" name="nom" required>
+      </div>
+      <div>
+        <label for="apres">Què he après?</label>
+        <textarea id="apres" name="apres" rows="3" required></textarea>
+      </div>
+      <div>
+        <label for="dificultats">Quines dificultats he tingut?</label>
+        <textarea id="dificultats" name="dificultats" rows="3" required></textarea>
+      </div>
+      <div>
+        <label for="milloraria">Què milloraria?</label>
+        <textarea id="milloraria" name="milloraria" rows="3" required></textarea>
+      </div>
+      <button type="submit">Enviar la reflexió</button>
+    </form>
+
+    <div id="reflexio-gracies">
+      <p><strong>Gràcies per la teva reflexió!</strong></p>
+      <p>Recorda comentar-la amb el professorat si vols aprofundir-hi.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  El Procés Tecnològic Pas a Pas · Tecnologia 1r ESO · Silvia Mejías
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

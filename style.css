@@ -1,0 +1,350 @@
+/* ==========================================================================
+   El Procés Tecnològic Pas a Pas — style.css
+   Paleta: tonalitats blaves, una per fase (necessitat, idea, disseny, construcció, avaluació)
+   ========================================================================== */
+
+:root {
+  --c-necessitat: #4A7FC1;
+  --c-idea: #3D8BC7;
+  --c-disseny: #1D6FA5;
+  --c-construccio: #0B2E4F;
+  --c-avaluacio: #8ECAE6;
+  --bg: #F5F9FC;
+  --text: #1B2A3A;
+  --text-suau: #55708A;
+  --card-bg: #FFFFFF;
+  --ok: #1D6FA5;
+  --error: #B23A48;
+  --radi: 14px;
+  --ombra: 0 4px 14px rgba(11, 46, 79, 0.10);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Verdana, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header.capcalera {
+  background: linear-gradient(120deg, var(--c-construccio), var(--c-disseny));
+  color: #fff;
+  padding: 2.5rem 1.5rem 2rem;
+  text-align: center;
+}
+
+header.capcalera h1 {
+  margin: 0 0 0.4rem;
+  font-size: 2rem;
+}
+
+header.capcalera p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 1.05rem;
+}
+
+nav.menu {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.6rem;
+  box-shadow: var(--ombra);
+}
+
+nav.menu a {
+  color: var(--text);
+  text-decoration: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+nav.menu a:hover { background: var(--bg); }
+
+main { max-width: 980px; margin: 0 auto; padding: 0 1.2rem; }
+
+section { padding: 3rem 0; border-bottom: 1px solid #eee; }
+section:last-of-type { border-bottom: none; }
+
+section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.3rem;
+}
+
+section .intro-seccio {
+  color: var(--text-suau);
+  margin-top: 0;
+  margin-bottom: 1.8rem;
+}
+
+/* ---------- Fases (Inici) ---------- */
+.fases-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 1rem;
+}
+
+.fase-card {
+  background: var(--card-bg);
+  border-radius: var(--radi);
+  box-shadow: var(--ombra);
+  border-top: 6px solid var(--fase-color, var(--c-disseny));
+  padding: 1.2rem 1rem;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.fase-card:hover { transform: translateY(-3px); }
+.fase-card.activa { outline: 3px solid var(--fase-color, var(--c-disseny)); }
+
+.fase-card .icona { font-size: 2.4rem; display: block; margin-bottom: 0.5rem; }
+.fase-card .nom-fase { font-weight: 700; font-size: 0.98rem; }
+
+#card-necessitat { --fase-color: var(--c-necessitat); }
+#card-idea { --fase-color: var(--c-idea); }
+#card-disseny { --fase-color: var(--c-disseny); }
+#card-construccio { --fase-color: var(--c-construccio); }
+#card-avaluacio { --fase-color: var(--c-avaluacio); }
+
+#infoFase {
+  margin-top: 1.5rem;
+  padding: 1rem 1.2rem;
+  background: var(--card-bg);
+  border-radius: var(--radi);
+  box-shadow: var(--ombra);
+  display: none;
+  border-left: 6px solid var(--c-disseny);
+}
+#infoFase.visible { display: block; }
+
+/* ---------- Exemples ---------- */
+.exemples-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.4rem;
+}
+
+.exemple-card {
+  background: var(--card-bg);
+  border-radius: var(--radi);
+  box-shadow: var(--ombra);
+  overflow: hidden;
+}
+
+.exemple-card .figura {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #E3EEF6;
+}
+
+.exemple-card .figura svg { width: 70%; height: 70%; }
+
+.exemple-card .contingut { padding: 1.1rem 1.2rem 1.3rem; }
+.exemple-card h3 { margin: 0 0 0.6rem; font-size: 1.15rem; }
+
+.exemple-card ol { padding-left: 1.2rem; margin: 0; font-size: 0.92rem; }
+.exemple-card ol li { margin-bottom: 0.35rem; }
+.exemple-card ol li strong { color: var(--c-disseny); }
+
+/* ---------- Qüestionaris ---------- */
+.quiz-box {
+  background: var(--card-bg);
+  border-radius: var(--radi);
+  box-shadow: var(--ombra);
+  padding: 1.6rem;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.quiz-progres {
+  font-size: 0.85rem;
+  color: var(--text-suau);
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+}
+
+.quiz-enunciat {
+  font-size: 1.1rem;
+  margin: 0 0 1.2rem;
+  font-weight: 600;
+}
+
+.opcions-grid {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.opcio-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border: 2px solid #C9DCEB;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 0.98rem;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.opcio-btn:hover:not(:disabled) { border-color: var(--c-disseny); }
+.opcio-btn:disabled { cursor: default; }
+
+.opcio-btn.correcte {
+  background: #DCEEF9;
+  border-color: var(--ok);
+  color: #0B2E4F;
+  font-weight: 700;
+}
+
+.opcio-btn.incorrecte {
+  background: #F7E4E7;
+  border-color: var(--error);
+  color: #7A2530;
+  font-weight: 700;
+}
+
+.feedback {
+  margin-top: 1rem;
+  font-weight: 600;
+  min-height: 1.4rem;
+}
+.feedback.ok { color: var(--ok); }
+.feedback.error { color: var(--error); }
+
+.vf-botons { display: flex; gap: 0.8rem; }
+.vf-botons .opcio-btn { text-align: center; font-weight: 700; }
+
+.btn-seguent, .btn-reiniciar {
+  margin-top: 1.1rem;
+  background: var(--c-construccio);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.3rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+.btn-seguent:hover, .btn-reiniciar:hover { opacity: 0.9; }
+
+.resultat-nombre { font-size: 1.6rem; font-weight: 800; color: var(--c-disseny); margin-bottom: 0.3rem; }
+
+.quiz-final { text-align: center; display: none; }
+.quiz-final.visible { display: block; }
+
+.oculta { display: none !important; }
+
+/* ---------- Recursos ---------- */
+.recursos-llista {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.recursos-llista li {
+  background: var(--card-bg);
+  border-radius: var(--radi);
+  box-shadow: var(--ombra);
+  padding: 1rem 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.recursos-llista .icona-recurs { font-size: 1.6rem; }
+
+.recursos-llista a {
+  color: var(--c-construccio);
+  font-weight: 700;
+  text-decoration: none;
+}
+.recursos-llista a:hover { text-decoration: underline; }
+
+.croquis-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-top: 1.4rem;
+}
+.croquis-grid figure { margin: 0; text-align: center; }
+.croquis-grid svg { width: 100%; max-width: 180px; background: #fff; border-radius: 10px; box-shadow: var(--ombra); padding: 0.6rem; }
+.croquis-grid figcaption { font-size: 0.82rem; color: var(--text-suau); margin-top: 0.4rem; }
+
+/* ---------- Formulari de reflexió ---------- */
+form#reflexio-form {
+  background: var(--card-bg);
+  border-radius: var(--radi);
+  box-shadow: var(--ombra);
+  padding: 1.6rem;
+  max-width: 640px;
+  margin: 0 auto;
+  display: grid;
+  gap: 1rem;
+}
+
+form#reflexio-form label {
+  font-weight: 700;
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+form#reflexio-form input,
+form#reflexio-form textarea {
+  width: 100%;
+  padding: 0.6rem 0.7rem;
+  border: 2px solid #C9DCEB;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+form#reflexio-form button {
+  justify-self: start;
+  background: var(--c-disseny);
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.6rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#reflexio-gracies {
+  display: none;
+  text-align: center;
+  background: var(--card-bg);
+  border-radius: var(--radi);
+  box-shadow: var(--ombra);
+  padding: 2rem;
+  max-width: 640px;
+  margin: 0 auto;
+}
+#reflexio-gracies.visible { display: block; }
+
+footer {
+  text-align: center;
+  padding: 1.6rem;
+  color: var(--text-suau);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+  header.capcalera h1 { font-size: 1.5rem; }
+  section { padding: 2rem 0; }
+}
